@@ -2,12 +2,12 @@ apiVersion: v1
 entries:
   fallernetes:
   - apiVersion: v2
-    created: "2025-05-18T13:05:23.400552686Z"
+    created: "2026-12-26T19:51:15.714106567Z"
     description: A Helm chart to distribute the project fallernetes
-    digest: 401c97ab79fae1c45b3a8eb6513251e43029e16bf7b11d83459278724d536988
+    digest: 9e1c9ba996c9553e8d14cc7370ae9a615d3a3c8fa18420bbb8ea581f98769794
     name: fallernetes
     type: application
     urls:
     - fallernetes-0.1.0.tgz
     version: 0.1.0
-generated: "2025-05-18T13:05:23.399246591Z"
+generated: "2026-12-26T19:51:15.712345535Z"
